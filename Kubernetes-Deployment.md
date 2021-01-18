@@ -29,10 +29,13 @@ Install k3s on the master machine to manage the kubernetes deployment. You can f
 
 `curl -sfL https://get.k3s.io | sh -`
 
-## Child Config
+## Agent Config
+
+### Configure Hostname
+Make sure the child has a unique hostname before joining it to the cluster.
 
 ### Install k3s
-To install k3s on the child node you must first get the token from the master. To get the token run the following command on the master
+To install k3s on the Agent node you must first get the token from the master. To get the token run the following command on the master
 
 `cat /var/lib/rancher/k3s/server/node-token`
 
