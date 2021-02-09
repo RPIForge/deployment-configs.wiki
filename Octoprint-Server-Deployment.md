@@ -6,4 +6,9 @@ longevity.
 
 
 ## openBalena Install
-Since openBalena u
+Since openBalena requires docker it must be installed in a standalone vm and not a jail.
+
+You can find the instructions on how to intall [here]()
+
+## InfluxDB Install
+
